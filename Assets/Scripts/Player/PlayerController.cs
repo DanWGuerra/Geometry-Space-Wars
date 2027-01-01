@@ -16,6 +16,11 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private InputAction moveAction;
     [SerializeField] private InputAction ShootAction;
 
+    [Header("Player Bounds")]
+    [SerializeField, Range(0f, 1f)] private float minScreenY = 0.05f;
+    [SerializeField, Range(0f, 1f)] private float maxScreenY = 0.4f;
+
+
     private void OnEnable()
     {
         moveAction.Enable();
@@ -68,12 +73,28 @@ public class PlayerController : MonoBehaviour
     {
         Vector2 movementInput = moveAction.ReadValue<Vector2>();
 
+        Camera cam = Camera.main;
+
+        float minY = cam.ViewportToWorldPoint(new Vector3(0f, minScreenY, 0f)).y;
+        float maxY = cam.ViewportToWorldPoint(new Vector3(0f, maxScreenY, 0f)).y;
+        Vector3 position = movement.transform.position;
+
+        position.y = Mathf.Clamp(position.y, minY, maxY);
+        movement.transform.position = position;
+
         Vector2 input = new Vector2(
             movementInput.x,
-            0
+            movementInput.y
         );
 
+
+
+
+        //position.y = Mathf.Clamp( position.y, minY, maxY );
+
+
         movement.Move(input);
+
     }
 
     public void HandleShooting()

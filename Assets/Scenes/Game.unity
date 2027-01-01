@@ -4359,7 +4359,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 1813b30ca111f6b4abcff338a384d8f3, type: 3}
+  m_Resource: {fileID: 8300000, guid: b150d52715224394d875a155c9a08d37, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -5860,7 +5860,7 @@ MonoBehaviour:
       m_Flags: 4
     - m_Name: up
       m_Id: 85c7b4fb-0ddf-4b34-8b5a-074005921e67
-      m_Path: 
+      m_Path: <Keyboard>/w
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -5868,7 +5868,7 @@ MonoBehaviour:
       m_Flags: 8
     - m_Name: down
       m_Id: 45697a94-1e53-47e2-ad46-2eb8d372d5f7
-      m_Path: 
+      m_Path: <Keyboard>/s
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -5916,6 +5916,8 @@ MonoBehaviour:
       m_Action: Shoot
       m_Flags: 0
     m_Flags: 0
+  minScreenY: 0.052
+  maxScreenY: 0.3
 --- !u!114 &1644210757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7553,7 +7555,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -303393016701280555, guid: 285d3ac896036684cb1b1dfdd61413e1, type: 3}
+  m_Sprite: {fileID: -4288367244746247631, guid: b40d69ea623008b48ad0615f17b405c1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
