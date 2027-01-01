@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 2316c40a263c6104ba87e2c9178251fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5158944945966085678
+    second: PLANETA_CONTORNO_0
+  - first:
+      213: -8437750342699256593
+    second: PLANETA_CONTORNO_1
+  - first:
+      213: -1332634325649477555
+    second: PLANETA_CONTORNO_2
+  - first:
+      213: 1534729064694944796
+    second: PLANETA_CONTORNO_3
+  - first:
+      213: 3989753572573956076
+    second: PLANETA_CONTORNO_4
+  - first:
+      213: 8733443831269387300
+    second: PLANETA_CONTORNO_5
+  - first:
+      213: 7816320224510315412
+    second: PLANETA_CONTORNO_6
+  - first:
+      213: 8477576569338202656
+    second: PLANETA_CONTORNO_7
+  - first:
+      213: -5058871587763474503
+    second: PLANETA_CONTORNO_8
+  - first:
+      213: -8882563648995098176
+    second: PLANETA_CONTORNO_9
+  - first:
+      213: -8492881656037470855
+    second: PLANETA_CONTORNO_10
+  - first:
+      213: -2297702702261303007
+    second: PLANETA_CONTORNO_11
+  - first:
+      213: 3275775261502240337
+    second: PLANETA_CONTORNO_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_0
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 4211
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d905e7a7eeb768b0800000000000000
+      internalID: -5158944945966085678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_1
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 4231
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4faf7b4c617ea80800000000000000
+      internalID: -8437750342699256593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_2
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 4220
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40bb243428818de0800000000000000
+      internalID: -1332634325649477555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_3
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 4187
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c141c97f3f37c4510800000000000000
+      internalID: 1534729064694944796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_4
+      rect:
+        serializedVersion: 2
+        x: 3137
+        y: 4135
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7cd925cb37e5730800000000000000
+      internalID: 3989753572573956076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_5
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 4083
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c63ac84ec633970800000000000000
+      internalID: 8733443831269387300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_6
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 4094
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b83a0e4d5297c60800000000000000
+      internalID: 7816320224510315412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_7
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 4003
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a049349f666a570800000000000000
+      internalID: 8477576569338202656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_8
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 3999
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfaa0f08174bc9b0800000000000000
+      internalID: -5058871587763474503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_9
+      rect:
+        serializedVersion: 2
+        x: 3748
+        y: 4010
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c189de4c6bcab480800000000000000
+      internalID: -8882563648995098176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 3971
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d847c8129332a80800000000000000
+      internalID: -8492881656037470855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_11
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 3982
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1298248e09bec10e0800000000000000
+      internalID: -2297702702261303007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PLANETA_CONTORNO_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 961
+        width: 4506
+        height: 2994
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1567ad99e34e57d20800000000000000
+      internalID: 3275775261502240337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PLANETA_CONTORNO_0: -5158944945966085678
+      PLANETA_CONTORNO_1: -8437750342699256593
+      PLANETA_CONTORNO_10: -8492881656037470855
+      PLANETA_CONTORNO_11: -2297702702261303007
+      PLANETA_CONTORNO_12: 3275775261502240337
+      PLANETA_CONTORNO_2: -1332634325649477555
+      PLANETA_CONTORNO_3: 1534729064694944796
+      PLANETA_CONTORNO_4: 3989753572573956076
+      PLANETA_CONTORNO_5: 8733443831269387300
+      PLANETA_CONTORNO_6: 7816320224510315412
+      PLANETA_CONTORNO_7: 8477576569338202656
+      PLANETA_CONTORNO_8: -5058871587763474503
+      PLANETA_CONTORNO_9: -8882563648995098176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
