@@ -1,4 +1,3 @@
-using Cinemachine;
 using System.Collections;
 using System.Runtime.CompilerServices;
 using UnityEngine;
@@ -9,8 +8,7 @@ public class TackleEnemy : MonoBehaviour
     [SerializeField] private float Timer;
     [SerializeField] private Transform playerPos;
     [SerializeField] private AudioSource AhShoot;
-    private Vector3 follow;
-    
+    private Vector2 follow;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -28,6 +26,7 @@ public class TackleEnemy : MonoBehaviour
             playerPos = playerScript.transform;
         }
 
+        
         Timer += Time.deltaTime;
         if(Timer < 2)
         {
@@ -35,7 +34,8 @@ public class TackleEnemy : MonoBehaviour
         }
         if(Timer >= 2 && playerScript != null)
         {
-            transform.Translate(follow * ImpulseForce * Time.deltaTime, Space.World);
+           
+            transform.Translate(follow * ImpulseForce * Time.deltaTime);
         }
         //transform.Translate(Vector3.down * ImpulseForce * Time.deltaTime);
     }
